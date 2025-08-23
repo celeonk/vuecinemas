@@ -34,7 +34,7 @@ body {
   padding: 0 15px;
 }
 
-.btn{
+.btn {
   max-width: 160px;
   width: 100%;
   background: var(--orange);
@@ -49,14 +49,29 @@ body {
 }
 
 @media (hover: hover) {
-  .btn:hover{
+  .btn:hover {
     background: var(--bg);
     color: var(--white);
   }
 }
 @media (hover: none) {
-  .btn:active{
+  .btn:active {
     background: var(--bg);
     color: var(--white);
   }
+}
+
+.title {
+  display: flex;
+  align-items: flex-start;
+}
+
+.title-h {
+  font-family: var(--CR);
+  font-weight: 400;
+  font-size: 36px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--orange);
+  color: var(--orange);
+  text-transform: capitalize;
 }
